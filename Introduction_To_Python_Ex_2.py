@@ -1,0 +1,5 @@
+print("XX X X X X X X X XX")
+print("XX 0 X 0 X 0 X 0 XX")
+print("XX X 0 X 0 X 0 X XX")
+print("XX 0 X 0 X 0 X 0 XX")
+print("XX X X X X X X X XX")
